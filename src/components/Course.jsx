@@ -3,10 +3,10 @@ import { GraduationCap, Calendar, MapPin, BookOpen } from 'lucide-react';
 const Course = () => {
   const courseInfo = {
     name: 'Análise e Desenvolvimento de Sistemas',
-    institution: 'Universidade Tecnológica',
-    period: '2022 - 2024',
+    institution: 'Ceep Theodoro de Bona',
+    period: '2022 - 2025',
     status: 'Em andamento',
-    location: 'São Paulo, SP'
+    location: 'Almirante Tamandaré, PR'
   };
 
   const subjects = [
@@ -147,7 +147,7 @@ const Course = () => {
                     ></div>
                   </div>
                   <p className="text-sm text-gray-600 mt-2">
-                    Previsão de conclusão: Dezembro 2024
+                    Previsão de conclusão: Dezembro 2025
                   </p>
                 </div>
               </div>

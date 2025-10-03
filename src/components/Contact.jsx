@@ -6,20 +6,20 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'seu@email.com',
-      href: 'mailto:seu@email.com'
+      value: 'marcoantoniofelixalmeida@gmail.com',
+      href: 'mailto:marcoantoniofelixalmeida@gmail.com'
     },
     {
       icon: Phone,
       label: 'Telefone',
-      value: '+55 (11) 99999-9999',
-      href: 'tel:+5511999999999'
+      value: '+55 (41) 9884-1033',
+      href: 'tel:+554198841033'
     },
     {
       icon: MapPin,
       label: 'Localização',
-      value: 'São Paulo, SP',
-      href: 'https://maps.google.com/?q=São+Paulo,SP'
+      value: 'Almirante Tamandaré, PR',
+      href: 'https://maps.google.com/?q=Almirante+Tamandaré,PR'
     }
   ];
 

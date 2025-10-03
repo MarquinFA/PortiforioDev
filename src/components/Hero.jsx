@@ -28,12 +28,11 @@ const Hero = () => {
         {/* Texto Principal */}
         <div className="max-w-4xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Olá, eu sou
+            Olá, eu sou Marco
             <span className="block text-white/90">Desenvolvedor</span>
           </h1>
-          
           <p className="text-xl md:text-2xl mb-8 text-white/80 max-w-2xl mx-auto leading-relaxed">
-            Estudante apaixonado por tecnologia, criando soluções digitais inovadoras 
+            Estudante apaixonado por tecnologia, criando soluções digitais inovadoras
             e sempre em busca de novos desafios no mundo da programação.
           </p>
 
@@ -75,7 +74,7 @@ const Hero = () => {
               <Linkedin size={24} />
             </a>
             <a 
-              href="mailto:seu@email.com"
+              href="marcoantoniofelixalmeida@gmail.com"
               className="p-3 rounded-full bg-white/10 backdrop-blur-sm hover:bg-white/20 transition-all duration-300 portfolio-hover-effect"
             >
               <Mail size={24} />

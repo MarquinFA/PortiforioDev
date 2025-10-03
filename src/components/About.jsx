@@ -3,7 +3,7 @@ import { Code, Coffee, Music, Gamepad2 } from 'lucide-react';
 const About = () => {
   const skills = [
     'JavaScript', 'React', 'Node.js', 'Python', 'HTML/CSS', 'Git',
-    'MongoDB', 'Express', 'Tailwind CSS', 'TypeScript'
+    'MongoDB', 'Office', 'TypeScript'
   ];
 
   const interests = [
@@ -46,8 +46,7 @@ const About = () => {
 
                 <p className="text-gray-700 leading-relaxed">
                   Quando não estou programando, gosto de explorar novas tecnologias, 
-                  ouvir música, jogar videogames e tomar um bom café enquanto planejo 
-                  meus próximos projetos.
+                  ouvir música, jogar videogames e praticar esportes.
                 </p>
               </div>
 

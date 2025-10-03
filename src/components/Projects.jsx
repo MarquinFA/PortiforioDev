@@ -6,14 +6,14 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-commerce Moderno',
-      description: 'Plataforma completa de e-commerce com carrinho de compras, sistema de pagamento e painel administrativo. Desenvolvido com React, Node.js e MongoDB.',
+      title: 'Aplicação Mern Stack',
+      description: 'Plataforma completa de uma biblioteca, onde podemos adicionar livros e retirar. Desenvolvido com React, Node.js e MongoDB.',
       image: '🛒',
       technologies: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Tailwind CSS'],
       category: 'Web',
       icon: ShoppingCart,
-      github: 'https://github.com/usuario/ecommerce',
-      demo: 'https://ecommerce-demo.com',
+      github: 'https://github.com/chgasparoto/mern-curso-intensivo',
+      demo: 'https://righteous-asp-ef7.notion.site/Aplica-o-MERN-Stack-1ebb1f43454581d99883c08c3657d8d7',
       featured: true
     },
     {
@@ -36,8 +36,8 @@ const Projects = () => {
       technologies: ['Vue.js', 'Express', 'PostgreSQL', 'JWT'],
       category: 'Web',
       icon: Globe,
-      github: 'https://github.com/usuario/sistema-academico',
-      demo: 'https://academico-demo.com',
+      github: 'https://github.com',
+      demo: '',
       featured: false
     },
     {
